@@ -1,0 +1,151 @@
+complaint,category
+"The campus Wi-Fi disconnects every few minutes in the library",IT and Network Support
+"My phone connects to campus Wi-Fi but no websites will load",IT and Network Support
+"I cannot join the campus network because authentication keeps failing",IT and Network Support
+"The internet is very slow in the lecture hall",IT and Network Support
+"My laptop keeps dropping its connection to the campus network",IT and Network Support
+"The student portal rejects my password even after I reset it",Student Portal Issues
+"The course registration page stays blank after I sign in",Student Portal Issues
+"I cannot see my exam timetable on the student portal",Student Portal Issues
+"The portal shows an error when I try to update my profile",Student Portal Issues
+"My transcript page keeps loading and never opens",Student Portal Issues
+"I paid my tuition but my student account still says unpaid",Finance and Payment Issues
+"My school fees payment was charged twice",Finance and Payment Issues
+"The payment page showed an error after taking money from my account",Finance and Payment Issues
+"I was charged the wrong amount for semester fees",Finance and Payment Issues
+"My scholarship credit is missing from my account balance",Finance and Payment Issues
+"Water is leaking from the ceiling in my hostel bathroom",Hostel and Maintenance Issues
+"The door handle in my hostel room is broken",Hostel and Maintenance Issues
+"The window in my hostel room will not close",Hostel and Maintenance Issues
+"The sink in our shared bathroom is blocked",Hostel and Maintenance Issues
+"The bed frame in my room is damaged",Hostel and Maintenance Issues
+"There has been no electricity in our hostel block since this morning",Electricity and Utilities
+"The backup generator did not start during the power outage",Electricity and Utilities
+"The socket in my room sparks when I plug in a charger",Electricity and Utilities
+"The corridor lights on my floor are not working",Electricity and Utilities
+"The power supply in my building cuts out every evening",Electricity and Utilities
+"I lost my student ID card and want to know how to replace it",Other Complaints
+"Where do I collect a package delivered to campus reception",Other Complaints
+"What time does the campus library close",Other Complaints
+"How can I request a letter confirming my enrollment",Other Complaints
+"When is the next campus event scheduled",Other Complaints
+"Campus wireless keeps asking me to sign in again during lectures",IT and Network Support
+"The connection in the computer lab drops when I open online resources",IT and Network Support
+"University Wi-Fi says connected but cannot reach any website",IT and Network Support
+"The router near my building has no signal today",IT and Network Support
+"I keep getting an authentication error on the campus network",IT and Network Support
+"Self-service signs me out whenever I open my grades",Student Portal Issues
+"My registered courses are missing from the student dashboard",Student Portal Issues
+"The online portal will not let me download my fee statement",Student Portal Issues
+"Uploading a profile photo to the student website fails",Student Portal Issues
+"The results page returns a server error after I log in",Student Portal Issues
+"My bank transfer for tuition is missing from my account",Finance and Payment Issues
+"I need a receipt for the accommodation payment I made yesterday",Finance and Payment Issues
+"My account balance did not change after I paid the outstanding fees",Finance and Payment Issues
+"The student account lists the registration charge twice",Finance and Payment Issues
+"The payment site said failed but my bank still debited me",Finance and Payment Issues
+"A pipe below the washbasin in my dorm room is dripping",Hostel and Maintenance Issues
+"The wardrobe in my hostel room is broken",Hostel and Maintenance Issues
+"The hinge on my hostel bathroom door has come loose",Hostel and Maintenance Issues
+"There is a crack in the wall of my dorm room",Hostel and Maintenance Issues
+"The hostel shower drain is blocked",Hostel and Maintenance Issues
+"The lights in our hostel hallway have been out since yesterday",Electricity and Utilities
+"The switch in my room sparks when I turn on the light",Electricity and Utilities
+"The generator stopped and our hostel block lost power",Electricity and Utilities
+"The breaker trips when I turn on the room lights",Electricity and Utilities
+"There is no electricity in my room even though the next room has power",Electricity and Utilities
+"Please share the dates for the next student union programmes",Other Complaints
+"How do I join the campus photography club",Other Complaints
+"Where should I report a lost item from the cafeteria",Other Complaints
+"Is the campus bookstore open on Saturdays",Other Complaints
+"Can you explain how to register for the university shuttle",Other Complaints
+The campus Wi-Fi is not working on my phone,IT and Network Support
+I cannot connect my laptop to the university internet,IT and Network Support
+The internet connection keeps disconnecting during online classes,IT and Network Support
+My computer cannot detect the campus wireless network,IT and Network Support
+The network is connected but I cannot access online resources,IT and Network Support
+I cannot connect to the printer in the computer laboratory,IT and Network Support
+The computer assigned to me in the lab will not start,IT and Network Support
+My laptop cannot access the university network,IT and Network Support
+The internet speed is too slow for downloading lecture materials,IT and Network Support
+I need help setting up my university email on my laptop,IT and Network Support
+I cannot log into my student dashboard,Student Portal Issues
+My registered courses are not showing on the portal,Student Portal Issues
+The portal keeps displaying an invalid login message,Student Portal Issues
+I cannot register for my courses this semester,Student Portal Issues
+My examination results are missing from the portal,Student Portal Issues
+The portal is showing another student's information,Student Portal Issues
+I cannot print my course registration slip,Student Portal Issues
+My student profile contains incorrect personal information,Student Portal Issues
+The portal crashes whenever I try to check my results,Student Portal Issues
+I cannot access my academic records online,Student Portal Issues
+My school fees payment has not reflected on the university portal,Finance and Payment Issues
+I want to report a failed transaction for my tuition,Finance and Payment Issues
+I need help getting a refund for an extra payment,Finance and Payment Issues
+My accommodation fee is showing as unpaid after payment,Finance and Payment Issues
+I cannot generate a payment invoice for my school fees,Finance and Payment Issues
+The university charged me twice for the same payment,Finance and Payment Issues
+My payment receipt has the wrong student details,Finance and Payment Issues
+I paid my acceptance fee but it is not showing,Finance and Payment Issues
+I need assistance correcting an error in my school fees bill,Finance and Payment Issues
+My outstanding balance is incorrect,Finance and Payment Issues
+The toilet in my hostel room is leaking,Hostel and Maintenance Issues
+My hostel room ceiling is damaged,Hostel and Maintenance Issues
+The tap in our bathroom is not working,Hostel and Maintenance Issues
+My room door cannot lock properly,Hostel and Maintenance Issues
+The hostel wardrobe drawer is broken,Hostel and Maintenance Issues
+There is water leaking from the hostel ceiling,Hostel and Maintenance Issues
+The mattress in my hostel room is damaged,Hostel and Maintenance Issues
+The bathroom floor tiles are coming off,Hostel and Maintenance Issues
+Our hostel drainage is blocked,Hostel and Maintenance Issues
+The window in my room is damaged and needs repair,Hostel and Maintenance Issues
+Our hostel has had no power since last night,Electricity and Utilities
+The generator is not supplying electricity to our building,Electricity and Utilities
+The lights in my lecture room are not working,Electricity and Utilities
+There is a burning smell coming from an electrical socket,Electricity and Utilities
+The power keeps going off whenever we use the electricity,Electricity and Utilities
+The hostel generator is making noise but producing no power,Electricity and Utilities
+The electricity in our classroom keeps fluctuating,Electricity and Utilities
+My room has no electricity but the rest of the building does,Electricity and Utilities
+The outdoor security lights are not working,Electricity and Utilities
+There is a problem with the electrical wiring in my hostel,Electricity and Utilities
+I have been feeling sick and need medical attention,Health and Medical Services
+I have a high fever and need to visit the campus clinic,Health and Medical Services
+I injured my leg during a football match,Health and Medical Services
+I need to see a doctor at the university health centre,Health and Medical Services
+I have been experiencing severe headaches since yesterday,Health and Medical Services
+I need help getting medication from the campus clinic,Health and Medical Services
+A student fainted during a lecture and needs medical help,Health and Medical Services
+I want to book an appointment with the school nurse,Health and Medical Services
+I have a stomach ache and need medical assistance,Health and Medical Services
+Someone in my hostel is having difficulty breathing and needs urgent help,Health and Medical Services
+Where can I collect my student identity card,Other Complaints
+How do I apply for a change of course,Other Complaints
+I want to know the opening hours of the university library,Other Complaints
+Where can I report a lost phone on campus,Other Complaints
+How can I join a student association,Other Complaints
+When will the next student orientation take place,Other Complaints
+Where is the university's main administrative office,Other Complaints
+How do I request an official letter from the university,Other Complaints
+I want to know the procedure for booking the university shuttle,Other Complaints
+Who should I contact about a campus event,Other Complaints
+I'm sick and need help,Health and Medical Services
+I am feeling unwell and need medical attention,Health and Medical Services
+I have a fever and need to see a doctor,Health and Medical Services
+I have a severe headache,Health and Medical Services
+I have been vomiting since morning,Health and Medical Services
+I have stomach pain and need medical assistance,Health and Medical Services
+I need to visit the campus clinic,Health and Medical Services
+I am feeling dizzy and weak,Health and Medical Services
+I injured my leg during football practice,Health and Medical Services
+I need medication from the health centre,Health and Medical Services
+A student fainted in my classroom,Health and Medical Services
+I have been coughing and feeling sick,Health and Medical Services
+I need to speak with a campus nurse,Health and Medical Services
+I am having difficulty breathing,Health and Medical Services
+I need medical attention urgently,Health and Medical Services
+My roommate is sick and needs help,Health and Medical Services
+Where is the university health centre,Health and Medical Services
+I have an infection and need treatment,Health and Medical Services
+I need to book an appointment with the doctor,Health and Medical Services
+I am experiencing chest pain,Health and Medical Services

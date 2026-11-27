@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Babcrew - Campus Help Desk</title>
+<style>
+  :root { --bg:#000; --panel:#080d12; --line:#12303d; --cyan:#4fd8ff; --text:#e6f6fb; --muted:#6f8c97; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; height:100dvh; display:flex; flex-direction:column; }
+  header { padding:16px 20px; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:12px; }
+  .dot { width:14px; height:14px; border-radius:50%; background:var(--cyan); box-shadow:0 0 12px var(--cyan); }
+  header h1 { font-size:1rem; font-weight:600; }
+  header span { color:var(--muted); font-size:.85rem; margin-left:auto; }
+  main { flex:1; overflow-y:auto; padding:24px 16px; }
+  #chat { max-width:720px; margin:0 auto; display:flex; flex-direction:column; gap:16px; }
+  .hello { text-align:center; margin-top:12vh; }
+  .hello h2 { font-size:1.6rem; font-weight:600; margin-bottom:8px; }
+  .hello p { color:var(--muted); margin-bottom:20px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; }
+  .chips button { background:none; border:1px solid var(--line); color:var(--text); padding:8px 14px; border-radius:20px; font-size:.85rem; cursor:pointer; }
+  .chips button:hover { border-color:var(--cyan); color:var(--cyan); }
+  .msg { max-width:85%; padding:12px 16px; border-radius:16px; line-height:1.5; }
+  .user { align-self:flex-end; background:var(--panel); border:1px solid var(--line); }
+  .bot { align-self:flex-start; border:1px solid var(--cyan); box-shadow:0 0 14px rgba(79,216,255,.15); }
+  .bot b { color:var(--cyan); }
+  .bot div + div { margin-top:4px; }
+  footer { padding:12px 16px 20px; }
+  form { max-width:720px; margin:0 auto; display:flex; align-items:flex-end; gap:8px; background:var(--panel); border:1px solid var(--line); border-radius:24px; padding:8px 8px 8px 18px; }
+  form:focus-within { border-color:var(--cyan); box-shadow:0 0 14px rgba(79,216,255,.2); }
+  textarea { flex:1; background:none; border:0; outline:0; color:var(--text); font:inherit; resize:none; max-height:140px; padding:8px 0; }
+  textarea::placeholder { color:var(--muted); }
+  form button { width:38px; height:38px; border:0; border-radius:50%; background:var(--cyan); color:#000; font-size:1.1rem; font-weight:700; cursor:pointer; }
+  form button:disabled { opacity:.4; cursor:default; }
+  small { display:block; text-align:center; color:var(--muted); font-size:.75rem; margin-top:10px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="dot"></div>
+  <h1>Babcrew</h1>
+  <span>Campus Help Desk</span>
+</header>
+
+<main>
+  <div id="chat">
+    <div class="hello" id="hello">
+      <h2>What's the problem?</h2>
+      <p>Describe your complaint or request. We'll sort it and send it to the right department.</p>
+      <div class="chips">
+        <button>I can't connect to the school Wi-Fi</button>
+        <button>My hostel room has no water</button>
+        <button>My result is missing from the portal</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <form id="form">
+    <textarea id="box" rows="1" placeholder="Describe your complaint..." required></textarea>
+    <button id="send" title="Send">&uarr;</button>
+  </form>
+  <small>Your complaint is reviewed by an admin before it is forwarded.</small>
+</footer>
+
+<script>
+const chat = document.getElementById('chat'), box = document.getElementById('box'),
+      send = document.getElementById('send'), main = document.querySelector('main');
+
+const add = (content, cls) => {
+  document.getElementById('hello')?.remove();
+  const message = document.createElement('div');
+  message.className = `msg ${cls}`;
+  message.textContent = content;
+  chat.appendChild(message);
+  main.scrollTop = main.scrollHeight;
+  return message;
+};
+
+async function submit(text) {
+  add(text, 'user');
+  send.disabled = true;
+  const reply = add('Babcrew is analysing your complaint...', 'bot');
+  try {
+    const res = await fetch('/api/predict', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({description: text})
+    });
+    const d = await res.json();
+    if (!res.ok) throw new Error(d.error || 'The complaint could not be analysed.');
+
+    reply.replaceChildren();
+    const addResultLine = (label, value) => {
+      const line = document.createElement('div');
+      const strong = document.createElement('b');
+      strong.textContent = label;
+      line.append(strong, document.createTextNode(` ${value}`));
+      reply.appendChild(line);
+    };
+    addResultLine('Category:', d.category);
+    addResultLine('Suggested department:', d.department);
+    addResultLine('Priority:', d.priority);
+  } catch (error) {
+    reply.textContent = error.message || 'Could not reach the server. Please try again.';
+  } finally {
+    send.disabled = false;
+    box.focus();
+  }
+}
+
+document.getElementById('form').onsubmit = e => {
+  e.preventDefault();
+  const t = box.value.trim();
+  if (t) { box.value = ''; box.style.height = 'auto'; submit(t); }
+};
+box.oninput = () => { box.style.height = 'auto'; box.style.height = box.scrollHeight + 'px'; };
+box.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); document.getElementById('form').requestSubmit(); } };
+document.querySelectorAll('.chips button').forEach(b => b.onclick = () => submit(b.textContent));
+</script>
+</body>
+</html>
